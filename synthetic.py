@@ -1,0 +1,2 @@
+from plot_and_run import export_synthetic_bundle_for_paper
+export_synthetic_bundle_for_paper()
